@@ -3,6 +3,15 @@
     <channel>
         <title>PerfectMemory</title>
         <item>
+            <title>0.17.28</title>
+            <pubDate>Tue, 22 Dec 2026 07:57:40 -0800</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>565</sparkle:version>
+            <sparkle:shortVersionString>0.17.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/download/v0.17.28/PerfectMemory-0.17.28.zip" length="15142129" type="application/octet-stream" sparkle:edSignature="QZ0YRAyOYqNP83v8eTzenF5atq9vANoOAKMIrFtKEfaIjD5jBr+kYLV2lppjutxAONQBCO27Oqufakb7Do6lBA=="/>
+        </item>
+        <item>
             <title>0.17.27</title>
             <pubDate>Mon, 14 Dec 2026 19:31:56 -0800</pubDate>
             <sparkle:channel>beta</sparkle:channel>
